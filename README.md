@@ -1,5 +1,7 @@
 # Social Content Studio (Agent Skill)
 
+[![AGXmart](https://agxmart.com/badge/agent-skills/claude-social-content-skill.svg)](https://agxmart.com/agent-skills/claude-social-content-skill)
+
 An open-source Agent Skill that turns Claude into a careful social media
 content studio for creators, founders and small brands. It follows the open
 [Agent Skills](https://agentskills.io/specification) `SKILL.md` format, so it
